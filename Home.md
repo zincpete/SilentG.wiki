@@ -9,3 +9,4 @@ You will require:
 
 During setup you'll need the receiver to capture the codes.
 
+![](https://github.com/zincpete/SilentG/wiki/images/433MhzReceiver.jpg)
