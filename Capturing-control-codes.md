@@ -9,7 +9,7 @@ Run the Curtains program in learn mode with:
     ./Curtains --learn
 
 Now, while holding the curtain controller very close/touching the transmitted press and hold one of the buttons for a couple of seconds.
-You should see the code for the button displayed.  Something like this
+You should see the code for the button displayed.  Something like this (pressing the open button)
 
     pi@raspberrypi:~/SilentG $ ./Curtains --learn
     Enable Receive interrupt on pin 2
@@ -19,5 +19,7 @@ You should see the code for the button displayed.  Something like this
 
 Press Ctrl + C to exit the program.
 Make a note of this code and which button you pressed.
+
+(eg open **0x1B3BFF7F3784B33A**)
 
 Repeat this process for the other two buttons.
